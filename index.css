@@ -1,39 +1,36 @@
 /*ACTUAL STYLING IS A LATER PROBLEM*/
 
-body {
-    height: 1000px;
-}
-
 nav {
     position: fixed;
     top: 0; /* need to establish the position to stick to */
     width: 100%;
     display: flex; /* allows for one singular row */
     justify-content: space-between; /* horizontal fill */
-    padding: 22px 20%; /* internal border: top, right, bottom, left */
+    padding: 22px 20%; /* internal border: top, right (<-- top), bottom (<-- top), left (<-- right) */
+    background-color: #500; /* needed, else will be transparent */
     box-shadow: 0px 0px 10px; /* hor offset, ver offset, size */
 }
 
-.brand-button {
+.name-button {
     /* both enable text to be centered in its own box */
     display: flex;
     align-items: center;
 }
 
-.brand-button h1 {
-    text-decoration: none; /* removes underline + coloring */
-    font-size: 28px;
+.name-button h1 {
+    font-size: 32px;
+    color: white;
 }
 
 .navigation {
     display: flex;
     align-items: center;
-    list-style: none;
 }
 
 .navigation a {
-    padding: 0px 0px 0px 20px; /* external border */
-    font-size: 18px;
+    padding-left: 25px; /* external */
+    font-size: 16px;
+    color: white;
 }
 
 #main {
