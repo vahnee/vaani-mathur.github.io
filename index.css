@@ -1,0 +1,60 @@
+nav {
+    position: fixed;
+    top: 0; /* need to establish the position to stick to */
+    width: 100%;
+    display: flex; /* allows for one singular row */
+    justify-content: space-between; /* horizontal fill */
+    padding: 22px 15%; /* internal border: top, right (<-- top), bottom (<-- top), left (<-- right) */
+    background-color: #500; /* needed, else will be transparent */
+    box-shadow: 0px 0px 10px; /* hor offset, ver offset, size */
+}
+
+.name-button {
+    /* both enable text to be centered in its own box */
+    display: flex;
+    align-items: center;
+}
+
+.name-button h1 {
+    font-size: 32px;
+    color: white;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+}
+
+.navigation a {
+    padding-left: 28px; /* external */
+    font-size: 17px;
+    color: white;
+}
+
+#main {
+    padding: 175px 15% 0px;
+}
+
+#intro {
+    display: flex;
+}
+
+#intro-image {
+    width: 45%;
+}
+
+#intro-desc {
+    width: 55%;
+    padding-left: 10%;
+}
+
+#intro-desc h1 {
+    font-size: 4vw;
+    text-align: center;
+    padding-bottom: 2%;
+}
+
+#intro-desc p {
+    font-size: 1.8vw;
+    text-align: justify;
+}
